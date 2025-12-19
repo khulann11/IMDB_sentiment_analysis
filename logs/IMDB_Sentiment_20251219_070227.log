@@ -1,0 +1,11 @@
+2025-12-19 07:02:27,737 | INFO | Log file: logs/IMDB_Sentiment_20251219_070227.log
+2025-12-19 07:02:31,970 | INFO | Train size: 25000
+2025-12-19 07:03:41,274 | INFO | === Embedding with bert-base ===
+2025-12-19 07:05:11,008 | INFO | === Embedding with bert-base ===
+2025-12-19 07:06:36,843 | INFO | === Embedding with bert-base ===
+2025-12-19 07:10:28,331 | INFO | === Embedding with roberta ===
+2025-12-19 07:13:34,528 | INFO | === Embedding with albert ===
+2025-12-19 07:17:20,968 | INFO | === Embedding with hatebert ===
+2025-12-19 07:21:18,713 | INFO | === Embedding with hatebert ===
+2025-12-19 07:24:45,808 | INFO | === Embedding with SBERT ===
+2025-12-19 07:30:04,448 | INFO | === Logistic Regression + CV | sbert ===

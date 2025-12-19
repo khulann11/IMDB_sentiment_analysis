@@ -1,0 +1,8 @@
+2025-12-16 18:17:00,704 | INFO | Log file: logs/bert_logreg_colab_20251216_181700.log
+2025-12-16 18:17:02,241 | INFO | Train size: 25000, Test size: 25000
+2025-12-16 18:17:02,247 | INFO | === Running roberta (roberta-base) ===
+2025-12-16 18:17:10,685 | INFO | Creating train embeddings...
+2025-12-16 18:19:57,198 | INFO | Creating test embeddings...
+2025-12-16 18:22:47,594 | INFO | RESULT | roberta | C=0.1 => Acc=0.8370, F1=0.8367
+2025-12-16 18:22:52,832 | INFO | RESULT | roberta | C=1.0 => Acc=0.8525, F1=0.8525
+2025-12-16 18:23:03,187 | INFO | RESULT | roberta | C=10.0 => Acc=0.8601, F1=0.8601

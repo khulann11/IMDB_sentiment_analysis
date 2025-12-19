@@ -1,0 +1,21 @@
+2025-12-17 00:59:43,040 | INFO | Experiment started: lstm
+2025-12-17 00:59:43,040 | INFO | Log file: /Users/khulantumurbaatar/Desktop/nlp_assignment/logs/lstm_20251217_005943.log
+2025-12-17 00:59:43,040 | INFO | Starting LSTM experiment
+2025-12-17 00:59:50,625 | INFO | Train size: 25000, Test size: 25000
+2025-12-17 00:59:55,521 | INFO | Tokenization and padding completed
+2025-12-17 00:59:55,539 | INFO | Training LSTM | emb_dim=100, units=64, dropout=0.2, lr=0.001
+2025-12-17 01:01:49,041 | INFO | RESULT | emb_dim=100, units=64, lr=0.001 => Accuracy=0.8597
+2025-12-17 01:01:49,043 | INFO | Training LSTM | emb_dim=100, units=64, dropout=0.2, lr=0.0005
+2025-12-17 01:03:36,950 | INFO | RESULT | emb_dim=100, units=64, lr=0.0005 => Accuracy=0.8708
+2025-12-17 01:03:36,951 | INFO | Training LSTM | emb_dim=100, units=128, dropout=0.2, lr=0.001
+2025-12-17 01:06:57,042 | INFO | RESULT | emb_dim=100, units=128, lr=0.001 => Accuracy=0.8291
+2025-12-17 01:06:57,043 | INFO | Training LSTM | emb_dim=100, units=128, dropout=0.2, lr=0.0005
+2025-12-17 01:11:52,712 | INFO | RESULT | emb_dim=100, units=128, lr=0.0005 => Accuracy=0.8397
+2025-12-17 01:11:52,714 | INFO | Training LSTM | emb_dim=200, units=64, dropout=0.2, lr=0.001
+2025-12-17 01:14:17,968 | INFO | RESULT | emb_dim=200, units=64, lr=0.001 => Accuracy=0.8692
+2025-12-17 01:14:17,970 | INFO | Training LSTM | emb_dim=200, units=64, dropout=0.2, lr=0.0005
+2025-12-17 01:17:50,271 | INFO | RESULT | emb_dim=200, units=64, lr=0.0005 => Accuracy=0.8714
+2025-12-17 01:17:50,273 | INFO | Training LSTM | emb_dim=200, units=128, dropout=0.2, lr=0.001
+2025-12-17 01:23:45,206 | INFO | RESULT | emb_dim=200, units=128, lr=0.001 => Accuracy=0.8044
+2025-12-17 01:23:45,208 | INFO | Training LSTM | emb_dim=200, units=128, dropout=0.2, lr=0.0005
+2025-12-17 01:30:01,942 | INFO | RESULT | emb_dim=200, units=128, lr=0.0005 => Accuracy=0.8720

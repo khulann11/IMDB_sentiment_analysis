@@ -1,0 +1,9 @@
+2025-12-19 15:41:19,186 | INFO | Experiment started: w2v_cbow_logreg_cv
+2025-12-19 15:41:19,186 | INFO | Log file: /Users/khulantumurbaatar/Desktop/nlp_assignment/logs/w2v_cbow_logreg_cv_20251219_154119.log
+2025-12-19 15:41:19,186 | INFO | ============================================================
+2025-12-19 15:41:19,186 | INFO | Word2Vec CBOW + Logistic Regression (CV)
+2025-12-19 15:41:19,186 | INFO | ============================================================
+2025-12-19 15:41:23,845 | INFO | Train samples: 25000
+2025-12-19 15:41:23,846 | INFO | --------------------------------------------------
+2025-12-19 15:41:23,846 | INFO | START | W2V CBOW + LogReg
+2025-12-19 15:41:23,849 | INFO |  Fold 1/5
